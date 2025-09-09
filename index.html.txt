@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>我的简易网站</title>
+  <style>
+    body {
+      font-family: "Microsoft Yahei", sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    p {
+      color: #666;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+    a:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h1>欢迎来到我的简易网站 🎉</h1>
+  <p>这是一个零成本搭建的网页。</p>
+  <a href="https://github.com">点我去 GitHub</a>
+</body>
+</html>
